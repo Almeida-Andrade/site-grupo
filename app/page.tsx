@@ -90,10 +90,11 @@ export default function Inicio() {
             </div>
 
             <p className={s.aberturaFrase} data-entra>
-              Imóveis, containers, construção, energia solar e estacionamento, todos de São Luís.
+              Incorporação, participações, imóveis sob medida (BTS), locação de empreendimentos próprios, containers,
+              construção, energia renovável e estacionamento.
             </p>
             <h1 className={s.titulo} data-entra style={ordem(1)}>
-              Cinco empresas, um&nbsp;só&nbsp;grupo.
+              Grupo Almeida Andrade
             </h1>
           </header>
 

@@ -7,7 +7,7 @@ const fonte = Archivo({
   subsets: ['latin'], variable: '--fonte', display: 'swap', axes: ['wdth'],
 })
 
-const TITULO = 'Grupo Almeida Andrade — cinco empresas de São Luís'
+const TITULO = 'Grupo Almeida Andrade — São Luís, MA'
 const DESCRICAO =
   'O Grupo Almeida Andrade reúne a E.G.I Empreendimentos (locação de imóveis próprios), ' +
   'a EGI Rental (locação de containers), a Exclusiva Engenharia (construção desde 1989), a Energy-E (energia solar) ' +

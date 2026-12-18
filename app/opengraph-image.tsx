@@ -19,8 +19,8 @@ export default async function Imagem() {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={src} width={1411 * 0.33} height={1059 * 0.33} alt="" />
-        <div style={{ marginTop: 40, fontSize: 34, color: '#33365C' }}>
-          Imóveis, containers, engenharia, energia solar e estacionamento
+        <div style={{ marginTop: 40, maxWidth: 980, fontSize: 32, lineHeight: 1.35, textAlign: 'center', color: '#33365C' }}>
+          Incorporação, participações, imóveis sob medida (BTS), locação de empreendimentos próprios, containers, construção, energia renovável e estacionamento
         </div>
       </div>
     ),
